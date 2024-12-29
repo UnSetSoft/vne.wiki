@@ -53,6 +53,3 @@ The configuration commands allow you to modify certain aspects of the game, such
 * `@setVar`
 * `@conditional`
 * `@setCondtion`
-
-> [!WARNING] 
->Some commands may be modified or deleted, it is recommended to read the list of changes in the release page.
