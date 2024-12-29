@@ -94,7 +94,7 @@ each scene must have a close command, this prevents the game from continuing on 
 @scene start
   : This is the beginning
   : And this is my future
-@endScene
+  @endScene
 ```
 ### Scenes, change scenes and return
 
