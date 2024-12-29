@@ -12,6 +12,12 @@ To start, download the latest available version of the [engine](https://github.c
 │   └── script.kag     # Main script file.
 ```
 
+## How to Customize
+
+1. **Edit `script.kag`**: Modify the script to add your own story.
+2. **Add resources**: Place background images in `game/assets/bg` and sprites in `game/assets/sprites`.
+3. **Run**: Rerun `vne.exe` to see the changes.
+
 ## Creating a game
 
 ```plaintext
