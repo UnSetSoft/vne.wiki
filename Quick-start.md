@@ -1,0 +1,1 @@
+Para comenzar, descarga la ultima versión disponible del motor y colocala dentro de una carpeta con el nombre de tu proyecto, y finalmente ejecuta el ejecutable. Esto generara los archivos necesarios para tu proyecto.
