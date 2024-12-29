@@ -14,7 +14,7 @@
 ```
 
 > [!IMPORTANT] 
->Variables currently have no practical use, so it is difficult to use them nowadays. On the other hand, there are variables recertified by the engine. These start with “engine.*”
+>Variables currently have no practical use, so it is difficult to use them nowadays. On the other hand, there are internal variables reservad by the engine. These start with “engine.*”
 
 ## Inside @scene Commands
 
