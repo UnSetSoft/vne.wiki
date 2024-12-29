@@ -74,6 +74,17 @@ You can position a sprite "left", "center" and "right".
   : This is the beginning
   : And this is my future
 ```
+### Script comments
+
+the script file accepts comments, any comment you write will be excluded from the engine execution. So it will not be taken as a wrong syntax or a command, so you can use them freely. You can also use it to prevent commands, dialogs and textures from being executed.
+
+```plaintext
+# TODO: This is my comment for you!
+@scene start
+  # @show_sprite sayuri_normal pos=left this line is excluded
+  : This is the beginning # TODO: Wow nice dialogue line!
+  : And this is my future
+```
 
 ### Ending the Game
 
