@@ -30,11 +30,13 @@
 
 ## Outside @scene commands
 
+* `@scene <key>`: create a scenario
 * `@char <key>`: Create a character, using the character's variable name it will be rendered and displayed on the screen. Optionally `@char` you can also pass a custom value `@char <key> = <value>` so you can use a custom name if you don't want to use the variable name.
 * `@var <key> = <value>`: allows you to define a variable
 * `@sprite <key> = <value>`: allows you to preload a sprite and store it in memory.
 * `@background <key> = <value>`:  allows you to preload a background and store it in memory.
 * `@conditional <key>`: Initialize a conditional flag as None. 
+* `@import <script name>`: permitr impotar un script. (the script.kag file has an `@scene start`, if you import a scene before it it will run that `@scene start`. Currently the engine does not have an @scene to start with so use the first one that exists.)
 
 ### Configuration commands
 
