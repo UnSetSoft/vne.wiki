@@ -46,7 +46,7 @@ You can place as many images/textures as you want, however, you must take into a
 
 ```plaintext
 @char Sayori
-@sprite sayori_normal = sayori_normal.png
+@sprite sayori_normal = sayori_normal
 
 @scene start
   @show_sprite sayuri_normal
